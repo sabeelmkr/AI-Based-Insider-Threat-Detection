@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment
+.env
+backend/.env
+
+# Node
+frontend/node_modules/
+
+# Python cache
+backend/**/__pycache__/
+
+# Model files
+trained_models/
+*.joblib
+*.pkl
+
+# Database
+*.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
